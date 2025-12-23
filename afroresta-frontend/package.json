@@ -1,7 +1,7 @@
 {
-  "name": "ubuntu-resto-dashboard",
+  "name": "afroresta-dashboard",
   "version": "1.0.0",
-  "description": "Ubuntu Resto Owner Command Center - Real-time Restaurant Monitoring",
+  "description": "AfroResta Owner Command Center - Real-time Restaurant Intelligence Dashboard",
   "private": true,
   "scripts": {
     "dev": "next dev",

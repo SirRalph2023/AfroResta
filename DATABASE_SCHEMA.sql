@@ -1,5 +1,5 @@
 -- ============================================================================
--- UBUNTU RESTO - Complete Database Schema
+-- AFRORESTA - Complete Database Schema
 -- PostgreSQL 15+ with TimescaleDB extension for time-series data
 -- ============================================================================
 

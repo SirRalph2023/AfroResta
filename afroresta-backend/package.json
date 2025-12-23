@@ -1,7 +1,7 @@
 {
-  "name": "ubuntu-resto-backend",
+  "name": "afroresta-backend",
   "version": "1.0.0",
-  "description": "Ubuntu Resto - AI-Powered Supervisor-Free Restaurant Management System",
+  "description": "AfroResta - Smart Restaurant Manager: AI-Powered Restaurant Intelligence",
   "main": "dist/main.js",
   "scripts": {
     "build": "nest build",
